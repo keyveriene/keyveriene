@@ -17,10 +17,10 @@
 
 [![Discord Presence](https://lanyard.kyrie25.dev/api/714385307679588383)](https://discord.com/users/714385307679588383)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ykitzkey&label=Profile%20views&color=0e75b6&style=flat" alt="ykitzkey" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=keyveriene&label=Profile%20views&color=0e75b6&style=flat" alt="keyveriene" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ykitzkey" alt="ykitzkey" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=keyveriene" alt="keyveriene" /></a> </p>
 
-<p><img align="left" height="193.05" src="https://github-readme-stats.vercel.app/api/top-langs?username=ykitzkey&show_icons=true&locale=en&layout=compact" alt="ykitzkey" /></p>
+<p><img align="left" height="193.05" src="https://github-readme-stats.vercel.app/api/top-langs?username=keyveriene&show_icons=true&locale=en&layout=compact" alt="keyveriene" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ykitzkey&show_icons=true&locale=en" alt="ykitzkey" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=keyveriene&show_icons=true&locale=en" alt="keyveriene" /></p>
